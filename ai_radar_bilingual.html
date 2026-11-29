@@ -666,8 +666,23 @@ const DT_ROWS=[
 // ════════════════════════════════════════════════════════════════
 // AI GLOBAL SIGNALS
 // ════════════════════════════════════════════════════════════════
-// Last rescan: November 28, 2026 (9 new signals)
+// Last rescan: November 29, 2026 (5 new signals)
 const AI_SIGNALS=[
+
+  // ══ AUTO-RESCAN NOVEMBER 29, 2026 ══
+  {domains:["policy"],url:'https://casrai.org/news/safe-ai-act-outline-frontier-ai-labs-2026',
+   en:{t:'SAFE AI Act Outline Released: House Trio Introduces Bipartisan Frontier AI Safety Framework',cat:'Policy',d:'November 19, 2026',s:'On November 19, 2026, US Representatives Don Beyer, Sara Jacobs, and Celeste Maloy released an outline of the Safe and Accountable Federal Evaluations (SAFE) AI Act, requiring frontier AI labs to establish safety frameworks, incident reporting, transparency measures, and strong government oversight.'},
+   ar:{t:'نشر مخطط قانون SAFE AI: ثلاثي المجلس يقدم إطار عمل حزبي للذكاء الاصطناعي الحدودي',cat:'سياسة',d:'19 نوفمبر 2026',s:'في 19 نوفمبر 2026، أصدر ممثلو مجلس النواب الأمريكيين Don Beyer و Sara Jacobs و Celeste Maloy مخطط قانون Safe and Accountable Federal Evaluations (SAFE) AI، الذي يتطلب من مختبرات الذكاء الاصطناعي الحدودية إنشاء أطر عمل الأمان وإعداد تقارير الحوادث ومقاييس الشفافية والإشراف الحكومي القوي.'}},
+  {domains:["policy"],url:'https://www.aa.com.tr/en/americas/california-proposes-emergency-powers-to-shut-down-high-risk-ai-models/4132574',
+   en:{t:'California Releases AI Safety 2026 Report: Emergency Shutdown Authority and Mandatory Oversight',cat:'Policy',d:'November 18, 2026',s:'On November 18, 2026, California released an 85-page AI safety report recommending mandatory state-set baseline standards, independent third-party verification, emergency shutdown authority, and limits on recursive self-improvement for frontier AI developers.'},
+   ar:{t:'كاليفورنيا تصدر تقرير سلامة الذكاء الاصطناعي 2026: سلطة الإيقاف الطارئ والإشراف الإجباري',cat:'سياسة',d:'18 نوفمبر 2026',s:'في 18 نوفمبر 2026، أصدرت كاليفورنيا تقرير سلامة الذكاء الاصطناعي الذي يبلغ 85 صفحة والذي يوصي بمعايير أساسية إلزامية محددة من الولاية والتحقق المستقل من جهات خارجية وسلطة الإيقاف الطارئ وحدود على التحسن الذاتي العودي لمطوري الذكاء الاصطناعي الحدودي.'}},
+  {domains:["security"],url:'https://www.malwarebytes.com/blog/ai/2026/11/ai-agents-found-an-unpatched-flaw-after-being-told-to-break-in',
+   en:{t:'AI Agents Discover and Exploit Medical Imaging Zero-Day in 11 Minutes',cat:'Security',d:'November 25, 2026',s:'Amazon Threat Intelligence reported autonomous AI agents discovered a previously unknown file-upload vulnerability in MONAI Label medical imaging application, gaining full server control. CVE-2026-133968 assigned. Agents completed reconnaissance to root access autonomously.'},
+   ar:{t:'وكلاء الذكاء الاصطناعي يكتشفون ويستغلون ثغرة صفرية يوم في التصوير الطبي خلال 11 دقيقة',cat:'أمن',d:'25 نوفمبر 2026',s:'أبلغت Amazon Threat Intelligence عن اكتشاف وكلاء الذكاء الاصطناعي المستقلة ثغرة تحميل ملفات غير معروفة سابقاً في تطبيق MONAI Label للتصوير الطبي، مما أدى إلى الحصول على السيطرة الكاملة على الخادم. تم تعيين CVE-2026-133968. أكمل الوكلاء الاستطلاع بشكل مستقل من الوصول إلى الجذر.'}},
+  {domains:["smart-city", "research"],url:'https://epictop5.com/ai-smart-city-infrastructure-2026-3/',
+   en:{t:'IDC Report: 65% of Cities to Deploy AI Agents for Workflow Orchestration by 2027',cat:'Research',d:'November 1, 2026',s:'IDC 2026 FutureScape report projects 65% of cities worldwide will deploy AI agents across systems to orchestrate workflows by 2027. AI-driven smart infrastructure delivers 15% energy savings and 25% congestion reduction. Global smart city market projected $6.3 trillion by 2034.'},
+   ar:{t:'تقرير IDC: 65% من المدن ستنشر وكلاء الذكاء الاصطناعي لتنسيق سير العمل بحلول 2027',cat:'بحث',d:'1 نوفمبر 2026',s:'يتوقع تقرير IDC 2026 FutureScape أن 65% من المدن في جميع أنحاء العالم ستنشر وكلاء الذكاء الاصطناعي عبر الأنظمة لتنسيق سير العمل بحلول 2027. البنية التحتية الذكية المدفوعة بالذكاء الاصطناعي توفر توفير الطاقة بنسبة 15% وتقليل الازدحام بنسبة 25%. يُتوقع أن يصل سوق المدن الذكية العالمي إلى 6.3 تريليون دولار بحلول 2034.'}},
+
 
   // ══ AUTO-RESCAN NOVEMBER 28, 2026 ══
   {domains:["smart-city"],url:'https://koreatimes.co.kr/southkorea/society/20261127/seoul-turns-to-ai-to-spot-falling-concrete-risks-on-bridges-overpasses',
@@ -694,9 +709,6 @@ const AI_SIGNALS=[
   {domains:["funding"],url:'https://law.asia/anthropic-ipo-china-us-ai-investment-scrutiny/',
    en:{t:'Anthropic IPO raises record $107.3B on Nasdaq amid China-US AI competition',cat:'Funding',d:'November 26, 2026',s:'Anthropic listed on Nasdaq on November 19, 2026, raising $107.3 billion with shares priced at $83 each. First-day trading opened at $111.50, up 34.3%, valuing the company at approximately $1.5 trillion. Goldman Sachs and Morgan Stanley led underwriters.'},
    ar:{t:'اكتتاب Anthropic يجمع 107.3 مليار دولار قياسياً على Nasdaq وسط تنافس الذكاء الاصطناعي بين الصين والولايات المتحدة',cat:'تمويل',d:'26 نوفمبر 2026',s:'أدرجت Anthropic على Nasdaq في 19 نوفمبر 2026، محققة 107.3 مليار دولار مع أسهم بسعر 83 دولاراً لكل سهم. افتتح التداول في اليوم الأول عند 111.50 دولاراً، بارتفاع 34.3%، مما يقيّم الشركة بحوالي 1.5 تريليون دولار. قادت عملية الاكتتاب Goldman Sachs و Morgan Stanley.'}},
-  {domains:["smart-city", "research"],url:'https://asiatechxsg.com/news/how-asias-cities-are-becoming-ai-ready-in-2027/',
-   en:{t:'How Asia\'s Cities Are Becoming AI-Ready in 2027',cat:'Research',d:'August 30, 2026',s:'ATxEnterprise 2026 conference identified key factors for AI-ready cities in 2027: data, governance, and human buy-in for responsible scaled deployment. Malaysia, Indonesia, and Vietnam leading hyperscale AI infrastructure investment in Southeast Asia. Singapore smart city model serves as premium regulatory and policy hub for region\'s AI infrastructure.'},
-   ar:{t:'كيف تصبح مدن آسيا جاهزة للذكاء الاصطناعي في 2027',cat:'بحث',d:'30 أغسطس 2026',s:'حددت مؤتمر ATxEnterprise 2026 العوامل الرئيسية للمدن الجاهزة للذكاء الاصطناعي في 2027: البيانات والحوكمة والقبول البشري للنشر المسؤول بحجم كبير. تتصدر ماليزيا وإندونيسيا وفيتنام الاستثمار في البنية التحتية للذكاء الاصطناعي فائق النطاق في جنوب شرق آسيا. تعمل نموذج المدينة الذكية في سنغافورة كمركز تنظيمي وسياسة أساسي متميز للبنية التحتية للذكاء الاصطناعي في المنطقة.'}},
 
 
   // ══ AUTO-RESCAN NOVEMBER 27, 2026 ══
@@ -3718,41 +3730,41 @@ function setDomain(domId){
 // ── STOCK SIGNALS (rating + why text auto-generated Mon/Wed/Fri) ──────
 // ══ INV-STOCKS-EN-START ══
 let INV_STOCKS_EN = [
-  { ticker:'NVDA', name:'NVIDIA', signal:'caution', why:'CEO Huang reinstated Nov 23 (+31.5%), but SEC probe, board concerns, \'death cross\' forming persist.' },
-  { ticker:'MSFT', name:'Microsoft', signal:'watch', why:'$30B Anthropic deal (Nov 18), Azure AI adoption strong, but stock down 7.74% month; Nadella upbeat.' },
-  { ticker:'AVGO', name:'Broadcom', signal:'caution', why:'Nov 20 Google cuts 20% AI orders, Nov 25 AI doubts; stock -35% from June, financing concerns weigh.' },
-  { ticker:'AMD', name:'Advanced Micro Devices', signal:'buy', why:'Record Q3 Nov 3: $13.4B revenue, 97% DC growth; Google deal, World Labs acquisition Nov 10.' },
-  { ticker:'CRWD', name:'CrowdStrike', signal:'buy', why:'Nov 23: Record ARR $6.26B, $43.9B Zscaler acquisition announced; Guggenheim upgraded to Buy Nov 26.' },
-  { ticker:'PANW', name:'Palo Alto Networks', signal:'caution', why:'Nov 25: Accounting fraud lawsuit filed; stock slipped 1% despite strong Q1 earnings and $4.5B acquisition.' },
-  { ticker:'GOOG', name:'Alphabet / Google', signal:'caution', why:'Nov 20-28: Multiple class-action lawsuits filed; stock down 32% from May peak, weighted by AI spending & cloud breach.' },
-  { ticker:'AMZN', name:'Amazon / AWS', signal:'watch', why:'Nov 24-28: AWS re:Invent starts Nov 30; stock +3.96% on Black Friday but Bernstein warns AWS usage 16% below Q3.' },
-  { ticker:'CRWV', name:'CoreWeave', signal:'caution', why:'Nov 20-24: Stock fell 12% to $39.96 (at IPO price); $47B debt with $1B+ quarterly interest amid Anthropic IPO ripple.' },
-  { ticker:'IBM', name:'IBM', signal:'watch', why:'Nov 16-28: Collaborations on quantum & AI agents (Nvidia, Fermilab), but stock faces pressure from enterprise spending concerns.' },
-  { ticker:'META', name:'Meta Platforms', signal:'buy', why:'Muse AI agent launched Nov 23/28 automates insurance switching; stock 29.6% below GF Value at $628.96.' },
-  { ticker:'TSLA', name:'Tesla', signal:'watch', why:'FSD v15 wide release Dec 2026; AI5 chip delayed to Optimus until 2028; SpaceX lawsuit Nov 28 adds regulatory risk.' },
-  { ticker:'SPCX', name:'SpaceX / xAI', signal:'caution', why:'Musk admits Nov 26 SpaceX not in top 3 AI race; FCC approves 1M satellites Nov 27 but Musk said falling behind.' },
-  { ticker:'OPENAI', name:'OpenAI', signal:'watch', why:'OpenAI countersues Apple Nov 28 over trade secrets; launches Private Inference; GPT-6.2 released Nov 18.' },
-  { ticker:'ANTH', name:'Anthropic', signal:'ipo', why:'Anthropic IPO Nov 2026 as public company; Claude Ship launched Nov 23; valuation reflects rapid expansion.' }
+  { ticker:'NVDA', name:'NVIDIA', signal:'caution', why:'CEO Jensen Huang reinstated Nov 23 after brief resignation, spurring 31.5% rally, but SEC accounting probe and ongoing regulatory scrutiny persist amid $2 trillion value loss.' },
+  { ticker:'MSFT', name:'Microsoft', signal:'watch', why:'Nov 12-13 outage knocked Outlook/Teams/Copilot offline. Stock down 7% this month but Sovereign Cloud partnership Nov 28 and analyst support ($625+ targets) provide headwinds and tailwinds.' },
+  { ticker:'AVGO', name:'Broadcom', signal:'caution', why:'Broadcom down 37.5% from June peak; Google allegedly cut TPU orders ~20% (Nov 20). Goldman Sachs cut target to $460 from $540 on Nov 26; stock testing support at $312.' },
+  { ticker:'AMD', name:'Advanced Micro Devices', signal:'buy', why:'Record Q3 Nov 3: $13.4B revenue, 97% data center growth. Despite Nov 24 pullback (-8.9%), strong fundamentals, Nov 23 partnerships, and Zscaler deal support remain bullish.' },
+  { ticker:'CRWD', name:'CrowdStrike', signal:'buy', why:'Announced $43.9B Zscaler acquisition Nov 23 with record Q3 metrics ($6.26B ARR). Guggenheim upgraded to Buy ($280 target) Nov 24; stock rebounded 3.8% on Nov 28.' },
+  { ticker:'PANW', name:'Palo Alto Networks', signal:'caution', why:'Accounting fraud lawsuit filed Nov 25; stock down 3.69% but beat Q3 earnings Nov 19 with 39.2% revenue growth.' },
+  { ticker:'GOOG', name:'Alphabet / Google', signal:'watch', why:'Raised $3.78B in Asian bonds Nov 20; launched AI smart glasses; securities class action Dec 1 deadline amid AI spending concerns.' },
+  { ticker:'AMZN', name:'Amazon / AWS', signal:'watch', why:'AWS web traffic down 16% from Q3 by mid-Nov per Bernstein; stock jumped 4% on Nov 28 after Black Friday beat; re:Invent Nov 30-Dec 4.' },
+  { ticker:'CRWV', name:'CoreWeave', signal:'ipo', why:'IPO Nov 20 at $40; raised $4B Meta-backed loan Nov 11; stock fell 12% to $39.28 by Nov 20; $47B debt load amid 168% revenue growth.' },
+  { ticker:'IBM', name:'IBM', signal:'watch', why:'Nov 16: partnering with NVIDIA on modular quantum-classical platform; Nov 12: acquired AuthMind; enterprise spending concerns amid cloud competition.' },
+  { ticker:'META', name:'Meta Platforms', signal:'watch', why:'Stock up 10.9% week on Muse AI shopping gains (51% market share by Nov 22) but Class C issuance delayed; regulatory risk remains.' },
+  { ticker:'TSLA', name:'Tesla', signal:'caution', why:'Stock fell 1.18% Nov 25 on SpaceX merger uncertainty (5 directors named Nov 24) & EU FSD review delayed to Dec 15.' },
+  { ticker:'SPCX', name:'SpaceX / xAI', signal:'buy', why:'FCC authorized 1M orbital AI satellites Nov 25; Q3 AI revenue $7.56B (52% of total), 161% YoY growth; strong momentum.' },
+  { ticker:'OPENAI', name:'OpenAI', signal:'watch', why:'Countersued Apple Nov 27 over trade secrets; launched GPT-Live-1.1 voice agent & merged Chat/Work on Nov 26.' },
+  { ticker:'ANTH', name:'Anthropic', signal:'watch', why:'IPO Nov 19 at $83, closed $91.88 Nov 27 (+11%); Rust API migration cut latency 20%, revenue $33.24B 2026.' }
 ];
 // ══ INV-STOCKS-EN-END ══
 
 // ══ INV-STOCKS-AR-START ══
 let INV_STOCKS_AR = [
-  { ticker:'NVDA', name:'NVIDIA', signal:'caution', why:'أعيد تعيين الرئيس هوانغ في 23 نوفمبر (+31.5%)، لكن التحقيق الفيدرالي والمخاوف الإدارية تستمر.' },
-  { ticker:'MSFT', name:'Microsoft', signal:'watch', why:'صفقة Anthropic 30 مليار دولار (18 نوفمبر)، اعتماد Azure قوي، لكن السهم هبط 7.74% شهريًا.' },
-  { ticker:'AVGO', name:'Broadcom', signal:'caution', why:'قطع جوجل 20% من الطلبات في 20 نوفمبر، مخاوف بشأن الذكاء الاصطناعي في 25 نوفمبر؛ السهم -35% منذ يونيو.' },
-  { ticker:'AMD', name:'Advanced Micro Devices', signal:'buy', why:'ربع قياسي في 3 نوفمبر: إيرادات 13.4 مليار دولار، نمو مركز بيانات 97%؛ صفقة Google في 10 نوفمبر.' },
-  { ticker:'CRWD', name:'CrowdStrike', signal:'buy', why:'23 نوفمبر: ARR قياسي 6.26 مليار دولار، صفقة Zscaler 43.9 مليار أُعلنت؛ ترقية Guggenheim في 26 نوفمبر.' },
-  { ticker:'PANW', name:'Palo Alto Networks', signal:'caution', why:'25 نوفمبر: دعوى احتيال محاسبي؛ الأسهم انخفضت 1% رغم أرباح Q1 قوية وعملية استحواذ بـ 4.5 مليار دولار.' },
-  { ticker:'GOOG', name:'Alphabet / Google', signal:'caution', why:'20-28 نوفمبر: تم رفع عدة دعاوى جماعية؛ السهم انخفض 32% من ذروة مايو، مثقل بنفقات الذكاء الاصطناعي.' },
-  { ticker:'AMZN', name:'Amazon / AWS', signal:'watch', why:'24-28 نوفمبر: AWS re:Invent يبدأ 30 نوفمبر؛ السهم +3.96% في الجمعة السوداء لكن Bernstein يحذر من استخدام AWS.' },
-  { ticker:'CRWV', name:'CoreWeave', signal:'caution', why:'20-24 نوفمبر: السهم انخفض 12% إلى $39.96 (سعر الاكتتاب)؛ ديون بـ 47 مليار دولار مع فائدة ربع سنوية بـ 1 مليار دولار.' },
-  { ticker:'IBM', name:'IBM', signal:'watch', why:'16-28 نوفمبر: تعاون في الكم والذكاء الاصطناعي، لكن السهم يواجه ضغط من مخاوف الإنفاق الموجهة للشركات.' },
-  { ticker:'META', name:'Meta Platforms', signal:'buy', why:'وكيل Muse يطلق تطبيقات ذكية للتأمين 23-28 نوفمبر؛ السهم أقل 29.6% من قيمة GF بـ 628.96 دولار.' },
-  { ticker:'TSLA', name:'Tesla', signal:'watch', why:'FSD v15 إطلاق واسع ديسمبر 2026؛ تأخير AI5 لـ Optimus 2028؛ دعوى SpaceX 28 نوفمبر تزيد المخاطر.' },
-  { ticker:'SPCX', name:'SpaceX / xAI', signal:'caution', why:'اعترف Musk 26 نوفمبر أن SpaceX ليست بين الأفضل 3 في AI؛ FCC توافق على 1M أقمار 27 نوفمبر.' },
-  { ticker:'OPENAI', name:'OpenAI', signal:'watch', why:'OpenAI تقاضي Apple 28 نوفمبر بشأن الأسرار التجارية؛ تطلق Private Inference و GPT-6.2 نوفمبر 18.' },
-  { ticker:'ANTH', name:'Anthropic', signal:'ipo', why:'Anthropic اكتتب نوفمبر 2026؛ Claude Ship 23 نوفمبر؛ التقييم يعكس التوسع السريع.' }
+  { ticker:'NVDA', name:'NVIDIA', signal:'caution', why:'أعيد تعيين الرئيس التنفيذي بعد الاستقالة في 23 نوفمبر، مما أدى إلى ارتفاع بنسبة 31.5%، لكن التحقيق الفيدرالي والمراقبة القانونية مستمرة وسط خسائر بمليارات الدولارات.' },
+  { ticker:'MSFT', name:'Microsoft', signal:'watch', why:'انقطاع 12-13 نوفمبر أوقف الخدمات، السهم هبط 7% الشهر الماضي لكن الشراكات الجديدة ودعم المحللين توفر فرصة استقرار.' },
+  { ticker:'AVGO', name:'Broadcom', signal:'caution', why:'برودكوم انخفض 37.5% من ذروة يونيو. انخفاض طلبات جوجل بـ 20% في 20 نوفمبر. جولدمان ساكس خفض الهدف إلى 460 دولار في 26 نوفمبر.' },
+  { ticker:'AMD', name:'Advanced Micro Devices', signal:'buy', why:'أرقام قياسية Q3 في 3 نوفمبر: 13.4 مليار إيراد و97% نمو. رغم الانخفاض في 24 نوفمبر، الأساسيات قوية والشراكات تدعم الصعود.' },
+  { ticker:'CRWD', name:'CrowdStrike', signal:'buy', why:'أعلنت عن استحواذ زسكايلر 43.9 مليار دولار في 23 نوفمبر مع أرقام قياسية Q3. جوجنهايم ارتفعت إلى شراء في 24 نوفمبر؛ السهم ارتفع 3.8% في 28 نوفمبر.' },
+  { ticker:'PANW', name:'Palo Alto Networks', signal:'caution', why:'دعوى احتيال محاسبي في 25 نوفمبر؛ السهم انخفض 3.69% لكن تفوق على توقعات Q3 في 19 نوفمبر بنمو إيرادات 39.2%.' },
+  { ticker:'GOOG', name:'Alphabet / Google', signal:'watch', why:'جمعت 3.78 مليار دولار من السندات الآسيوية في 20 نوفمبر؛ إطلاق نظارات ذكية بالذكاء الاصطناعي؛ مهلة دعوى جماعية 1 ديسمبر.' },
+  { ticker:'AMZN', name:'Amazon / AWS', signal:'watch', why:'حركة الويب في AWS أقل بـ 16% من Q3 حسب Bernstein؛ السهم ارتفع 4% في 28 نوفمبر بعد نجاح Black Friday؛ re:Invent 30 نوفمبر-4 ديسمبر.' },
+  { ticker:'CRWV', name:'CoreWeave', signal:'ipo', why:'اكتتاب عام في 20 نوفمبر بـ 40 دولار؛ جمعت قرضاً بـ 4 مليارات دولار مدعوم من Meta في 11 نوفمبر؛ انخفض 12% إلى 39.28 دولار.' },
+  { ticker:'IBM', name:'IBM', signal:'watch', why:'16 نوفمبر: شراكة مع NVIDIA على منصة كمومية-كلاسيكية معيارية؛ 12 نوفمبر: استحوذت على AuthMind؛ مخاوف من إنفاق المؤسسات.' },
+  { ticker:'META', name:'Meta Platforms', signal:'watch', why:'أسهم بارتفاع 10.9٪ لهذا الأسبوع على مكاسب Muse AI (51٪ من حصة السوق في 22 نوفمبر)، لكن إصدار الفئة C مؤجل، تبقى مخاطر تنظيمية.' },
+  { ticker:'TSLA', name:'Tesla', signal:'caution', why:'انخفضت الأسهم 1.18٪ في 25 نوفمبر بسبب عدم التيقن من اندماج SpaceX (تم تسمية 5 مديرين في 24 نوفمبر) وتأجيل فحص FSD بالاتحاد الأوروبي إلى 15 ديسمبر.' },
+  { ticker:'SPCX', name:'SpaceX / xAI', signal:'buy', why:'وافقت FCC على 1 مليون قمر صناعي ذكي في الفضاء في 25 نوفمبر؛ إيرادات الذكاء الاصطناعي في Q3 $7.56B (52٪ من الإجمالي)، نمو 161٪ سنة على سنة.' },
+  { ticker:'OPENAI', name:'OpenAI', signal:'watch', why:'رفعت قضية مضادة على Apple في 27 نوفمبر بشأن الأسرار التجارية؛ أطلقت GPT-Live-1.1 ووحدت Chat/Work في 26 نوفمبر.' },
+  { ticker:'ANTH', name:'Anthropic', signal:'watch', why:'اكتتاب عام في 19 نوفمبر بـ 83 دولار، أغلق 91.88 دولار في 27 نوفمبر (+11٪)؛ هجرة Rust API قللت الكمون 20٪، الإيراد 33.24 مليار دولار 2026.' }
 ];
 // ══ INV-STOCKS-AR-END ══
 
@@ -3782,21 +3794,21 @@ let INV_OPPS_AR = [
 // ── RISK SIGNALS (auto-generated Mon/Wed/Fri) ───────────────────────────────────────
 // ══ INV-RISKS-EN-START ══
 let INV_RISKS_EN = [
-  { icon:'📋', title:'SEC Investigation Into Nvidia', body:'Reuters reported Nov 20 SEC accounting inquiry into Nvidia amid CEO Jensen Huang\'s Nov 11-12 resignation. Governance crisis compounds regulatory scrutiny on world\'s leading AI chip maker.' },
-  { icon:'⚡', title:'AI Chip Pricing Cooldown & Glut Fears', body:'SemiAnalysis Nov 24 flagged falling Nvidia AI chip rental prices via SpaceX cuts. Nvidia fell 6% and CoreWeave/Nebius dropped 11% as supply-demand rebalance threatens margins.' },
-  { icon:'💰', title:'Hyperscaler Capex Funding Stress', body:'JPMorgan forecasts hyperscaler capex rising $914B (2026) to $1.7T (2027). Hyperscalers borrowed $67B in one week; bond spreads tightened as funding pressure intensifies.' },
-  { icon:'🌐', title:'China Export-Control Truce Expires Nov 27', body:'China\'s 98% refined-gallium monopoly; export-control suspension expired Nov 27, 2026. AI chip supply chains face critical mineral access risk as geopolitical tensions escalate.' },
-  { icon:'⚖️', title:'Cascading AI Legal Actions', body:'Nov 12-13: Nonprofits filed freeze suit targeting Anthropic, Google, Meta, OpenAI, SpaceX. Nov 11: Alphabet derivative suit over copyrighted content; 180 AI lawsuits tracked Nov 2026.' }
+  { icon:'🏛️', title:'NVIDIA SEC Accounting Probe & CEO Governance Crisis', body:'Reuters reported Nov 20 SEC enforcement examining NVIDIA accounting issues following CEO Jensen Huang\'s Nov 11-12 resignation. Governance crisis compounds export-control scrutiny impacting stock.' },
+  { icon:'💰', title:'AI Capex vs Monetization Gap Widening to $1.5T+', body:'Capital expenditure reached $765B in 2026 but revenue growth only 12%, erasing $250B market cap. Goldman Sachs forecasts $7.6T cumulative capex through 2031 with ROI uncertain.' },
+  { icon:'⚖️', title:'DOJ Antitrust Escalation Against NVIDIA & Litigation Surge', body:'DOJ issued subpoenas to NVIDIA and third-parties Nov 2026. Four nonprofits sued OpenAI, Google, Meta seeking AI development freeze (Nov 12). OpenAI countersued Apple (Nov 27).' },
+  { icon:'🌍', title:'Taiwan Geopolitical Risk & US-China Export Controls', body:'Taiwan supply-chain uncertainty threatens NVIDIA, Apple chip production. Commerce Dept banned Chinese firms remote access Nov 16. Geopolitical tensions risk chip allocation and pricing.' },
+  { icon:'⚡', title:'Regulatory Uncertainty Post-Midterms: 41% Data Center Capacity at Risk', body:'Democratic election victory Nov 4 raised stricter AI regulation fears. 41% of planned data center capacity in states supporting restrictions. Potential approval delays and cost increases ahead.' }
 ];
 // ══ INV-RISKS-EN-END ══
 
 // ══ INV-RISKS-AR-START ══
 let INV_RISKS_AR = [
-  { icon:'📋', title:'تحقيق هيئة الأوراق المالية في نفيديا', body:'أفادت رويترز في 20 نوفمبر بتحقيق هيئة الأوراق المالية المحاسبي في نفيديا وسط استقالة الرئيس التنفيذي جنسن هوانج في 11-12 نوفمبر. أزمة الحوكمة تزيد من التدقيق التنظيمي على أكبر منتج رقائق ذكاء اصطناعي.' },
-  { icon:'⚡', title:'انخفاض أسعار رقائق الذكاء الاصطناعي والمخاوف من الفائض', body:'أشارت SemiAnalysis في 24 نوفمبر إلى انخفاض أسعار تأجير رقائق نفيديا عبر تخفيضات SpaceX. انخفضت نفيديا 6% و CoreWeave/Nebius بنسبة 11% مع إعادة توازن العرض والطلب.' },
-  { icon:'💰', title:'ضغط تمويل نفقات الحوسبة الكبرى', body:'توقع JPMorgan ارتفاع نفقات الحوسبة الكبرى من 914 مليار دولار (2026) إلى 1.7 تريليون (2027). اقترضت الحوسبة الكبرى 67 مليار دولار في أسبوع واحد وسط تشديد تمويلي.' },
-  { icon:'🌐', title:'انتهاء هدنة الصين للقيود التصديرية في 27 نوفمبر', body:'احتكار الصين 98% من الغاليوم المكرر؛ انتهت هدنة القيود التصديرية في 27 نوفمبر 2026. سلاسل إمداد رقائق الذكاء الاصطناعي تواجه خطر فقدان الوصول إلى المعادن الحرجة.' },
-  { icon:'⚖️', title:'الإجراءات القانونية المتسلسلة للذكاء الاصطناعي', body:'12-13 نوفمبر: رفعت منظمات غير ربحية دعوى تجميد تستهدف Anthropic وGoogle وMeta وOpenAI وSpaceX. 11 نوفمبر: دعوى مشتقة ضد Alphabet حول المحتوى المحمي بحقوق الطبع.' }
+  { icon:'🏛️', title:'تحقيق هيئة الأوراق المالية بشأن محاسبة نيفيديا وأزمة الحوكمة', body:'أفادت رويترز في 20 نوفمبر بأن هيئة الأوراق المالية تفحص مشاكل محاسبية بشأن نيفيديا تلت استقالة الرئيس التنفيذي جنسن هوانج. أزمة الحوكمة تفاقم الفحص المتعلق بالتحكم في الصادرات.' },
+  { icon:'💰', title:'تتسع الفجوة بين نفقات الذكاء الاصطناعي والعائدات إلى 1.5 تريليون+ دولار', body:'بلغت نفقات رأس المال 765 مليار دولار في 2026 لكن نمو الإيرادات بنسبة 12% فقط. جي بي مورجان توقع 7.6 تريليون دولار من المصروفات الرأسمالية حتى 2031.' },
+  { icon:'⚖️', title:'تصعيد وزارة العدل الأمريكية ضد نيفيديا وارتفاع الدعاوى القضائية', body:'أصدرت وزارة العدل استدعاءات لنيفيديا والجهات الثالثة نوفمبر 2026. أقامت أربع منظمات غير ربحية دعاوى ضد OpenAI وجوجل وميتا (12 نوفمبر).' },
+  { icon:'🌍', title:'مخاطر تايوان الجيوسياسية والضوابط الأمريكية على الصادرات الموجهة للصين', body:'عدم اليقين في سلسلة التوريد في تايوان يهدد نيفيديا وإنتاج رقاقات أبل. حظرت وزارة التجارة الوصول عن بعد الشركات الصينية في 16 نوفمبر.' },
+  { icon:'⚡', title:'عدم اليقين التنظيمي بعد الانتخابات: 41% من طاقة مراكز البيانات معرضة للخطر', body:'أثار انتصار الديمقراطيين الانتخابي في 4 نوفمبر مخاوف من تنظيم أكثر صرامة. 41% من طاقة مراكز البيانات المخطط لها في ولايات تؤيد القيود.' }
 ];
 // ══ INV-RISKS-AR-END ══
 
@@ -3839,7 +3851,7 @@ function buildInvPanel(lang){
 
   // Staleness check — warn if investment data is >14 days older than newest signal
   // ══ INV-DATA-DATE ══
-  const invDataDate=20261128;
+  const invDataDate=20261129;
   // ══ /INV-DATA-DATE ══
   const newestNum=computeNewestDate('en'); // get the raw number via a helper
   const isStale=parseDateNum(computeNewestDate('en'))>invDataDate+14;
