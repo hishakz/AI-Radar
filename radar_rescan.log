@@ -9053,3 +9053,44 @@
 [2026-11-29 18:50:20 KSA]   Weekly sections (opportunities, INSPECT cards) run on the Monday scan — skipped today
 [2026-11-29 18:50:20 KSA] ═══ RESCAN COMPLETE ═══
 
+[2026-11-30 22:38:34 KSA] Manual run triggered (--now flag)
+[2026-11-30 22:38:34 KSA] ═══ RESCAN STARTED ═══
+[2026-11-30 22:38:34 KSA]   Scanning: smart city AI inspection continuous monitoring autonomous 2026
+[2026-11-30 22:38:46 KSA]     ✓ 3 signals found
+[2026-11-30 22:38:48 KSA]   Scanning: AI construction excavation inspection drones robots 2026
+[2026-11-30 22:38:55 KSA]     ✓ 3 signals found
+[2026-11-30 22:38:57 KSA]   Scanning: AI food safety restaurant inspection automated 2026
+[2026-11-30 22:39:05 KSA]     ✓ 2 signals found
+[2026-11-30 22:39:07 KSA]   Scanning: AI building housing inspection smart technology 2026
+[2026-11-30 22:39:12 KSA]     ✓ 1 signals found
+[2026-11-30 22:39:14 KSA]   Scanning: AI inspection policy regulation government 2026
+[2026-11-30 22:39:22 KSA]     ✓ 3 signals found
+[2026-11-30 22:39:24 KSA]   Scanning: AI model release Anthropic OpenAI Google 2026
+[2026-11-30 22:39:29 KSA]     ✓ 3 signals found
+[2026-11-30 22:39:31 KSA]   Scanning: AI security cybersecurity vulnerability 2026
+[2026-11-30 22:39:40 KSA]     ✓ 3 signals found
+[2026-11-30 22:39:42 KSA]   Scanning: AI investment funding IPO 2026
+[2026-11-30 22:39:49 KSA]     ✓ 3 signals found
+[2026-11-30 22:39:51 KSA]   Scanning: AI predictions outlook 2027 forecast trends inspection smart city
+[2026-11-30 22:39:58 KSA]     ✓ 3 signals found
+[2026-11-30 22:40:00 KSA]   Total new signals: 24
+[2026-11-30 22:40:00 KSA]   Updating AI Global Signals...
+[2026-11-30 22:40:00 KSA]   ↩ 15 duplicate(s) skipped
+[2026-11-30 22:40:00 KSA]   ✚ 8 new signals to inject
+[2026-11-30 22:40:19 KSA]   ✓ Translated 8/8 signals to Arabic
+[2026-11-30 22:40:19 KSA]   ✓ 8 added, 15 skipped
+[2026-11-30 22:40:19 KSA]   🧹 Pruned 3 signals older than 90 days
+[2026-11-30 22:40:19 KSA]   [Market Intel] Updating risk signals...
+[2026-11-30 22:40:35 KSA]   ✓ Risk signals updated (5 items)
+[2026-11-30 22:40:35 KSA]   [Market Intel] Updating stock signals...
+[2026-11-30 22:41:18 KSA]   ✓ Stock signals updated (15 refreshed, 0 kept from previous run, invDataDate → 20261130)
+[2026-11-30 22:41:18 KSA]   [Market Intel] Updating opportunity vectors (weekly)...
+[2026-11-30 22:41:40 KSA]   ✓ Opportunity vectors updated (6 themes)
+[2026-11-30 22:41:40 KSA]   [INSPECT] Regenerating sector cards (weekly)...
+[2026-11-30 22:41:40 KSA]     Sector: city
+[2026-11-30 22:42:21 KSA]     Sector: construction
+[2026-11-30 22:42:59 KSA]     Sector: food
+[2026-11-30 22:43:37 KSA]     Sector: housing
+[2026-11-30 22:44:18 KSA]   ✓ INSPECT cards regenerated (16 cards)
+[2026-11-30 22:44:18 KSA] ═══ RESCAN COMPLETE ═══
+
