@@ -10128,3 +10128,37 @@
 [2026-12-31 17:52:43 KSA]   Weekly sections (opportunities, INSPECT cards) run on the Monday scan — skipped today
 [2026-12-31 17:52:43 KSA] ═══ RESCAN COMPLETE ═══
 
+[2027-01-01 18:15:42 KSA] Manual run triggered (--now flag)
+[2027-01-01 18:15:42 KSA] ═══ RESCAN STARTED ═══
+[2027-01-01 18:15:42 KSA]   Scanning: smart city AI inspection continuous monitoring autonomous 2027
+[2027-01-01 18:15:52 KSA]     ✓ 3 signals found
+[2027-01-01 18:15:54 KSA]   Scanning: AI construction excavation inspection drones robots 2027
+[2027-01-01 18:16:01 KSA]     ✓ 3 signals found
+[2027-01-01 18:16:03 KSA]   Scanning: AI food safety restaurant inspection automated 2027
+[2027-01-01 18:16:07 KSA]     ✓ 2 signals found
+[2027-01-01 18:16:09 KSA]   Scanning: AI building housing inspection smart technology 2027
+[2027-01-01 18:16:15 KSA]     ✓ 2 signals found
+[2027-01-01 18:16:17 KSA]   Scanning: AI inspection policy regulation government 2027
+[2027-01-01 18:16:25 KSA]     ✓ 3 signals found
+[2027-01-01 18:16:27 KSA]   Scanning: AI model release Anthropic OpenAI Google 2027
+[2027-01-01 18:16:33 KSA]     ✓ 3 signals found
+[2027-01-01 18:16:35 KSA]   Scanning: AI security cybersecurity vulnerability 2027
+[2027-01-01 18:16:42 KSA]     ✓ 3 signals found
+[2027-01-01 18:16:44 KSA]   Scanning: AI investment funding IPO 2027
+[2027-01-01 18:16:51 KSA]     ✓ 3 signals found
+[2027-01-01 18:16:53 KSA]   Scanning: AI predictions outlook 2028 forecast trends inspection smart city
+[2027-01-01 18:17:00 KSA]     ✓ 3 signals found
+[2027-01-01 18:17:02 KSA]   Total new signals: 25
+[2027-01-01 18:17:02 KSA]   Updating AI Global Signals...
+[2027-01-01 18:17:02 KSA]   ↩ 4 duplicate(s) skipped
+[2027-01-01 18:17:02 KSA]   ✚ 21 new signals to inject
+[2027-01-01 18:17:53 KSA]   ✓ Translated 21/21 signals to Arabic
+[2027-01-01 18:17:53 KSA]   ✓ 21 added, 4 skipped
+[2027-01-01 18:17:53 KSA]   🧹 Pruned 15 signals older than 90 days
+[2027-01-01 18:17:53 KSA]   [Market Intel] Updating risk signals...
+[2027-01-01 18:18:07 KSA]   ✓ Risk signals updated (5 items)
+[2027-01-01 18:18:07 KSA]   [Market Intel] Updating stock signals...
+[2027-01-01 18:18:47 KSA]   ✓ Stock signals updated (15 refreshed, 0 kept from previous run, invDataDate → 20270101)
+[2027-01-01 18:18:47 KSA]   Weekly sections (opportunities, INSPECT cards) run on the Monday scan — skipped today
+[2027-01-01 18:18:47 KSA] ═══ RESCAN COMPLETE ═══
+
